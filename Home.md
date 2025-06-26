@@ -18,13 +18,13 @@ Traditional electromagnetic simulation methods struggle with metamaterials due t
 - Convergence issues near plasmonic resonances
 - Limited parameter space generalisability
 
-This PINN approach embeds Maxwell's equations directly into neural network training, achieving:
+This PINN approach will embed Maxwell's equations directly into neural network training, achieving:
 - Real-time field prediction across arbitrary geometries
 - Mesh-free computation with automatic differentiation
 - Inverse design capabilities for optimal metamaterial parameters
 - Scalable simulation from nanoscale to macroscale
 
-## Key Features
+## Planned Features
 - **Mesh-free computation**: No spatial discretisation required
 - **Real-time inference**: Forward pass in milliseconds
 - **Inverse design**: Optimise metamaterial parameters for target responses
